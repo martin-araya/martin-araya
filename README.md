@@ -39,7 +39,7 @@ func main() {
   Name:        "Martín Araya",
   Age:         25,
   Location:    "Santiago, Chile 🇨🇱",
-  CurrentRole: "Developer @ Symlab",
+  CurrentRole: "IT Consultant @ ARES IT SpA",
   Background:  "Machinery Engineer ➡️ Full Stack Developer",
   Education:   "BSc Computer Science @ UNAB (2026)",
   Superpower:  "Systems thinking applied to software",
